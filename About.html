@@ -10,7 +10,7 @@
     <link rel="icon" type="image/png" href="images/favlogo2.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Mono:wght@400;500&family=Inter+Tight:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
     <link rel="stylesheet" href="styles.css">
     <script>
@@ -22,19 +22,19 @@
 <body>
     <header class="site-header" id="header">
         <div class="container nav">
-            <a href="index.html" class="logo">JB<span>.</span></a>
+            <a href="index.html" class="wordmark">James Bailey</a>
             <div class="nav-actions">
-                <a href="index.html#work" class="btn btn-ghost btn-small"><i class='bx bx-left-arrow-alt'></i> Back to portfolio</a>
-                <button class="icon-btn" id="theme-toggle" aria-label="Toggle light / dark theme"><i class='bx bx-sun'></i></button>
+                <a href="index.html#work" class="btn btn-ghost btn-sm">← Back to portfolio</a>
+                <button class="icon-btn" id="theme-toggle" aria-label="Toggle light / dark theme"><i class='bx bx-moon'></i></button>
             </div>
         </div>
     </header>
 
     <main>
         <section class="page-hero">
-            <div class="container reveal">
-                <p class="section-label">About me</p>
-                <h1>This is me.</h1>
+            <div class="container">
+                <p class="label reveal">About me</p>
+                <h1 class="display reveal">This is <span class="muted">me.</span></h1>
             </div>
         </section>
 
@@ -53,8 +53,8 @@
                 <h2>Outside work</h2>
                 <p>I go to the gym, cycle, play guitar and do motorsport track days in a car I built with my brothers. I've travelled through New Zealand, Australia, Thailand, America and Europe — these days it's family holidays with my two kids, who keep me busy.</p>
 
-                <div class="btn-row" style="margin-top:2rem">
-                    <a href="index.html#contact" class="btn">Get in touch</a>
+                <div class="btn-row" style="margin-top:2.4rem">
+                    <a href="index.html#contact" class="btn">Get in touch <span class="btn-arrow" aria-hidden="true">→</span></a>
                     <a href="https://drive.google.com/file/d/14a7RhZTC8EaTYvQxcT4eoz9o8GRVUQzh/view?usp=sharing" class="btn btn-ghost" target="_blank" rel="noopener"><i class='bx bx-file'></i> Résumé</a>
                 </div>
             </div>
@@ -67,9 +67,11 @@
     </main>
 
     <footer class="site-footer">
-        <div class="container footer-inner">
-            <p>© <span id="year">2026</span> James Bailey. All rights reserved.</p>
-            <a href="index.html" class="back-top"><i class='bx bx-left-arrow-alt'></i> Home</a>
+        <div class="container">
+            <div class="footer-bottom mono-sm">
+                <span>© <span id="year">2026</span> James Bailey. All rights reserved.</span>
+                <a href="index.html">← Home</a>
+            </div>
         </div>
     </footer>
 

@@ -20,15 +20,15 @@ if (menuBtn && navLinks) {
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
 }
 
-// Light / dark theme (dark by default, choice remembered)
+// Light / dark theme (light by default, choice remembered)
 const updateThemeIcon = () => {
-    const light = document.documentElement.dataset.theme === 'light';
-    themeToggle.querySelector('i').className = light ? 'bx bx-moon' : 'bx bx-sun';
+    const dark = document.documentElement.dataset.theme === 'dark';
+    themeToggle.querySelector('i').className = dark ? 'bx bx-sun' : 'bx bx-moon';
 };
 if (themeToggle) {
     updateThemeIcon();
     themeToggle.addEventListener('click', () => {
-        const next = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
+        const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
         document.documentElement.dataset.theme = next;
         try { localStorage.setItem('theme', next); } catch (e) {}
         updateThemeIcon();

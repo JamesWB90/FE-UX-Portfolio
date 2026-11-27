@@ -5,13 +5,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>James Bailey — Front-End Developer &amp; UX Designer</title>
-    <meta name="description" content="James Bailey is a front-end developer and UX designer based in Kent/London, building fast, accessible websites for small businesses.">
-    <meta name="theme-color" content="#0d0f14">
+    <meta name="description" content="James Bailey is a front-end developer and UX designer in Kent / London, building fast, professional websites, online shops and web apps for small businesses.">
+    <meta name="theme-color" content="#e8e7dc">
 
     <link rel="icon" type="image/png" href="images/favlogo2.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Mono:wght@400;500&family=Inter+Tight:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
     <link rel="stylesheet" href="styles.css">
 
@@ -28,23 +28,19 @@
     <!-- ---------------- Header ---------------- -->
     <header class="site-header" id="header">
         <div class="container nav">
-            <a href="#home" class="logo">JB<span>.</span></a>
-
+            <a href="#home" class="wordmark">James Bailey</a>
             <nav class="nav-links" id="nav-links" aria-label="Main">
                 <a href="#about">About</a>
                 <a href="#work">Work</a>
                 <a href="#skills">Skills</a>
+                <a href="#process">Process</a>
                 <a href="#services">Services</a>
-                <a href="#contact" class="btn btn-small">Let's talk</a>
+                <a href="#faqs">FAQs</a>
+                <a href="#contact" class="btn btn-sm">Let's talk <span class="btn-arrow" aria-hidden="true">→</span></a>
             </nav>
-
             <div class="nav-actions">
-                <button class="icon-btn" id="theme-toggle" aria-label="Toggle light / dark theme">
-                    <i class='bx bx-sun'></i>
-                </button>
-                <button class="icon-btn menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
-                    <i class='bx bx-menu'></i>
-                </button>
+                <button class="icon-btn" id="theme-toggle" aria-label="Toggle light / dark theme"><i class='bx bx-moon'></i></button>
+                <button class="icon-btn menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class='bx bx-menu'></i></button>
             </div>
         </div>
     </header>
@@ -53,43 +49,62 @@
 
         <!-- ---------------- Hero ---------------- -->
         <section class="hero" id="home">
-            <div class="hero-glow" aria-hidden="true"></div>
             <div class="container hero-grid">
                 <div class="hero-text">
-                    <p class="eyebrow reveal"><span class="pulse"></span> Available for new projects</p>
-                    <h1 class="reveal">Hi, I'm James.<br>I build <span class="gradient-text">websites that work</span> for small businesses.</h1>
-                    <p class="lead reveal">Front-end developer and UX designer based in Kent / London. I design and build fast, accessible sites — from the first sketch in Figma to a working back end and admin dashboard.</p>
-                    <div class="hero-cta reveal">
-                        <a href="#work" class="btn">See my work <i class='bx bx-down-arrow-alt'></i></a>
-                        <a href="#contact" class="btn btn-ghost">Get in touch</a>
-                    </div>
-                    <ul class="socials reveal" aria-label="Social links">
-                        <li><a href="https://github.com/JamesWB90" target="_blank" rel="noopener" aria-label="GitHub"><i class='bx bxl-github'></i></a></li>
-                        <li><a href="https://www.linkedin.com/in/james-bailey-0668a389/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a></li>
-                        <li><a href="https://www.instagram.com/jamesb.codes/" target="_blank" rel="noopener" aria-label="Instagram"><i class='bx bxl-instagram'></i></a></li>                    </ul>
+                    <p class="label reveal"><span class="pulse"></span> Available for new projects</p>
+                    <h1 class="display reveal">Hi, I’m James. I&nbsp;build websites that work <span class="muted">for small businesses.</span></h1>
                 </div>
 
-                <div class="hero-photo reveal">
-                    <img src="images/profile.jpg" alt="James Bailey" width="1600" height="1600">
-                    <div class="float-card">
-                        <i class='bx bx-code-alt'></i>
-                        <div><strong>HTML · CSS · JS</strong><span>Node.js · React · Figma</span></div>
+                <div class="hero-aside reveal">
+                    <div class="hero-photo">
+                        <img src="images/profile.jpg" alt="James Bailey" width="1600" height="1600">
+                        <div class="float-card">
+                            <i class='bx bx-code-alt'></i>
+                            <div><strong>HTML · CSS · JS</strong><span>Node.js · React · Figma</span></div>
+                        </div>
                     </div>
+                    <p>Front-end developer and UX designer based in Kent / London. I design and build fast, accessible sites — from the first sketch in Figma to a working back end and admin dashboard.</p>
+                    <div class="btn-row">
+                        <a href="#work" class="btn">See my work <span class="btn-arrow" aria-hidden="true">↓</span></a>
+                        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+                    </div>
+                    <ul class="socials" aria-label="Social links">
+                        <li><a href="https://github.com/JamesWB90" target="_blank" rel="noopener" aria-label="GitHub"><i class='bx bxl-github'></i></a></li>
+                        <li><a href="https://www.linkedin.com/in/james-bailey-0668a389/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a></li>
+                        <li><a href="https://www.instagram.com/jamesb.codes/" target="_blank" rel="noopener" aria-label="Instagram"><i class='bx bxl-instagram'></i></a></li>
+                    </ul>
                 </div>
+            </div>
+
+            <div class="toolbar" aria-hidden="true">
+                <div class="toolbar-track">
+                    <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span><span>Node.js</span><span>Stripe</span><span>Supabase</span><span>Netlify</span><span>Tailwind</span><span>Figma</span><span>Sass</span><span>Git</span>
+                    <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span><span>Node.js</span><span>Stripe</span><span>Supabase</span><span>Netlify</span><span>Tailwind</span><span>Figma</span><span>Sass</span><span>Git</span>
+                </div>
+            </div>
+
+            <div class="hero-strip" aria-hidden="true">
+                <img src="images/projects/clockin-helper.jpg" alt="" width="1200" height="640">
+                <img src="images/projects/common-goods.jpg" alt="" width="1200" height="750">
+                <img src="images/projects/ember-bean.jpg" alt="" width="1200" height="640">
+                <img src="images/projects/meridian.jpg" alt="" width="1200" height="640">
             </div>
         </section>
 
-        <!-- ---------------- About ---------------- -->
-        <section class="section" id="about">
+        <!-- ---------------- About (dark) ---------------- -->
+        <section class="section dark" id="about">
             <div class="container about-grid">
-                <div class="about-text reveal">
-                    <p class="section-label">About me</p>
-                    <h2>From music tech and project management to the web.</h2>
-                    <p>I came to coding later in life. After studying music technology and working in studios, on film sets and in retail, I spent six years as an office admin and project manager for a property developer — and helped set up and brand a local coffee shop. That's where I discovered UX design.</p>
-                    <p>I then trained at the Bath Spa University web development bootcamp and have kept building ever since. Today I make complete websites for small businesses: designed with the user in mind, coded by hand, and backed by simple, secure servers.</p>
-                    <p>Outside work you'll find me at the gym, on a bike, playing guitar, at motorsport track days in a car I built with my brothers — or keeping up with my two kids.</p>
+                <div class="about-text">
+                    <p class="label reveal">About me</p>
+                    <p class="statement reveal">From music tech and project management to the web, <span class="muted">building sites that make small businesses look as good as they really are.</span></p>
 
-                    <ul class="strengths">
+                    <div class="about-bio reveal">
+                        <p>I came to coding later in life. After studying music technology and working in studios, on film sets and in retail, I spent six years as an office admin and project manager for a property developer — and helped set up and brand a local coffee shop. That’s where I discovered UX design.</p>
+                        <p>I then trained at the Bath Spa University web development bootcamp and have kept building ever since. Today I make complete websites for small businesses: designed with the user in mind, coded by hand, and backed by simple, secure servers.</p>
+                        <p>Outside work you’ll find me at the gym, on a bike, playing guitar, at motorsport track days in a car I built with my brothers — or keeping up with my two kids.</p>
+                    </div>
+
+                    <ul class="strengths reveal">
                         <li><i class='bx bx-bulb'></i> Problem solving</li>
                         <li><i class='bx bx-palette'></i> Creative ideas</li>
                         <li><i class='bx bx-task'></i> Project management</li>
@@ -97,200 +112,174 @@
                         <li><i class='bx bx-happy'></i> Easy to work with</li>
                         <li><i class='bx bx-conversation'></i> Client-focused</li>
                     </ul>
+                </div>
 
-                    <div class="btn-row">
-                        <a href="About.html" class="btn btn-ghost">More about me</a>
-                        <a href="https://drive.google.com/file/d/14a7RhZTC8EaTYvQxcT4eoz9o8GRVUQzh/view?usp=sharing" class="btn btn-ghost" target="_blank" rel="noopener"><i class='bx bx-file'></i> Résumé</a>
+                <aside class="about-card reveal">
+                    <p class="label">At a glance</p>
+                    <div class="stat-row">
+                        <div class="stat"><strong>10</strong><span>Projects built</span></div>
+                        <div class="stat"><strong>4</strong><span>Recent builds</span></div>
                     </div>
-                </div>
+                    <div class="person">
+                        <img src="images/me.JPG" alt="" width="96" height="96">
+                        <div>
+                            <p class="person-name">James Bailey</p>
+                            <p class="mono-sm">Front-end developer / UX designer</p>
+                        </div>
+                    </div>
+                    <p class="small">You work with me directly, from the first call to launch day and beyond.</p>
+                    <div class="btn-row">
+                        <a href="About.html" class="btn btn-light btn-sm">More about me <span class="btn-arrow" aria-hidden="true">→</span></a>
+                        <a href="https://drive.google.com/file/d/14a7RhZTC8EaTYvQxcT4eoz9o8GRVUQzh/view?usp=sharing" class="btn btn-ghost btn-sm" target="_blank" rel="noopener"><i class='bx bx-file'></i> Résumé</a>
+                    </div>
+                </aside>
+            </div>
 
-                <div class="about-gallery reveal" aria-label="Photos from my travels">
-                    <img src="images/Skiing.jpeg" alt="Skiing" loading="lazy">
-                    <img src="images/hobiton.JPG" alt="Hobbiton, New Zealand" loading="lazy">
-                    <img src="images/Aus.JPG" alt="Australia" loading="lazy">
-                    <img src="images/rafting.JPG" alt="White-water rafting" loading="lazy">
-                    <img src="images/Biking.JPG" alt="Mountain biking" loading="lazy">
-                    <img src="images/Harrypotter.JPG" alt="Harry Potter studio tour" loading="lazy">
-                </div>
+            <div class="container about-gallery reveal" aria-label="Photos from my travels">
+                <img src="images/Skiing.jpeg" alt="Skiing" loading="lazy">
+                <img src="images/hobiton.JPG" alt="Hobbiton, New Zealand" loading="lazy">
+                <img src="images/Aus.JPG" alt="Australia" loading="lazy">
+                <img src="images/rafting.JPG" alt="White-water rafting" loading="lazy">
+                <img src="images/Biking.JPG" alt="Mountain biking" loading="lazy">
+                <img src="images/Harrypotter.JPG" alt="Harry Potter studio tour" loading="lazy">
             </div>
         </section>
 
         <!-- ---------------- Work ---------------- -->
-        <section class="section section-alt" id="work">
+        <section class="section" id="work">
             <div class="container">
-                <div class="section-head reveal">
-                    <p class="section-label">Selected work</p>
-                    <h2>Recent builds</h2>
-                    <p>A live web app used to track staff hours, plus three complete small-business websites, each with a hand-coded front end and a lightweight Node.js back end.</p>
+                <div class="section-head">
+                    <p class="label reveal">Selected work</p>
+                    <h2 class="heading reveal">Recent builds, <span class="muted">designed and coded end to end.</span></h2>
+                    <p class="section-intro reveal">A live web app used to track staff hours, plus three complete small-business websites, each with a hand-coded front end and a lightweight Node.js back end.</p>
                 </div>
 
-                <div class="featured">
-                    <article class="feature-card reveal">
-                        <div class="feature-media">
-                            <img src="images/projects/clockin-helper.jpg" alt="Clock-in Helper staff clock-in screen and records log" loading="lazy">
-                        </div>
-                        <div class="feature-body">
-                            <p class="feature-kind">Web app · Live</p>
-                            <h3>Clock-in Helper</h3>
-                            <p>A staff clock-in and hours-tracking app for small businesses. Staff clock in and out on a shared tablet, and owners manage everything from their own dashboard.</p>
-                            <ul class="feature-list">
-                                <li>Tablet clock-in screen opened by a secret link, so no staff passwords are needed</li>
-                                <li>Owner dashboard: staff, rotas, a filterable hours log with shift durations, and CSV export</li>
-                                <li>Multi-business sign-up, Google Sheets sync and installable on phones and tablets</li>
-                            </ul>
-                            <ul class="tags"><li>React</li><li>Vite</li><li>Tailwind CSS</li><li>Supabase</li><li>PWA</li></ul>
-                            <div class="feature-links">
-                                <a href="https://clockinhelper.netlify.app/" class="btn btn-small" target="_blank" rel="noopener"><i class='bx bx-link-external'></i> Live app</a>
-                            </div>
-                        </div>
-                    </article>
+                <article class="case reveal">
+                    <a class="case-media" href="https://clockinhelper.netlify.app/" target="_blank" rel="noopener" tabindex="-1">
+                        <img src="images/projects/clockin-helper.jpg" alt="Clock-in Helper staff clock-in screen and records log" loading="lazy" width="1200" height="640">
+                    </a>
+                    <div class="case-body">
+                        <span class="chip">Case 01/04 · Live</span>
+                        <h3>Clock-in Helper</h3>
+                        <p class="mono-sm">Web app / Staff hours tracking</p>
+                        <p>A staff clock-in and hours-tracking app for small businesses. Staff clock in and out on a shared tablet, and owners manage everything from their own dashboard.</p>
+                        <p class="mono-sm result-label">Features:</p>
+                        <ul class="feature-list">
+                            <li>Tablet clock-in screen opened by a secret link, so no staff passwords are needed</li>
+                            <li>Owner dashboard: staff, rotas, a filterable hours log with shift durations, and CSV export</li>
+                            <li>Multi-business sign-up, Google Sheets sync and installable on phones and tablets</li>
+                        </ul>
+                        <ul class="tags"><li>React</li><li>Vite</li><li>Tailwind CSS</li><li>Supabase</li><li>PWA</li></ul>
+                        <a href="https://clockinhelper.netlify.app/" class="btn btn-sm" target="_blank" rel="noopener">Live app <span class="btn-arrow" aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
 
-                    <!-- To add a live link to the sites below, add a .feature-links block like the one above. -->
-                    <article class="feature-card reveal">
-                        <div class="feature-media">
-                            <img src="images/projects/meridian.jpg" alt="Meridian & Co. business website homepage" loading="lazy">
-                        </div>
-                        <div class="feature-body">
-                            <p class="feature-kind">Business website</p>
-                            <h3>Meridian &amp; Co.</h3>
-                            <p>A polished site for a business advisory firm — services, process, testimonials and FAQ, with a contact form that feeds a private admin dashboard.</p>
-                            <ul class="feature-list">
-                                <li>Animated stats, testimonial carousel and light / dark theme</li>
-                                <li>Contact &amp; newsletter API with validation, rate limiting and spam honeypot</li>
-                                <li>Token-protected admin: search, filter, update status, export to CSV</li>
-                            </ul>
-                            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Node.js</li><li>REST API</li></ul>
-                        </div>
-                    </article>
+                <article class="case reveal">
+                    <a class="case-media" href="https://common-goods-store.netlify.app/" target="_blank" rel="noopener" tabindex="-1">
+                        <img src="images/projects/common-goods.jpg" alt="Common Goods online store homepage" loading="lazy" width="1200" height="750">
+                    </a>
+                    <div class="case-body">
+                        <span class="chip">Case 02/04 · Live</span>
+                        <h3>Common Goods</h3>
+                        <p class="mono-sm">E-commerce / Online store</p>
+                        <p>A clean, minimal online shop for homeware — product filtering, a slide-out basket and a full checkout flow backed by a real order API.</p>
+                        <p class="mono-sm result-label">Features:</p>
+                        <ul class="feature-list">
+                            <li>Search, category filters, sorting and stock badges</li>
+                            <li>Stripe Checkout payments: card, Apple Pay and Google Pay, confirmed server-side and by webhook</li>
+                            <li>Server re-prices orders and reserves stock; admin shows revenue, orders and stock</li>
+                        </ul>
+                        <ul class="tags"><li>JavaScript</li><li>Node.js</li><li>Stripe</li><li>Netlify Functions</li><li>E-commerce</li></ul>
+                        <a href="https://common-goods-store.netlify.app/" class="btn btn-sm" target="_blank" rel="noopener">Live site <span class="btn-arrow" aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
 
-                    <article class="feature-card reveal">
-                        <div class="feature-media">
-                            <img src="images/projects/ember-bean.jpg" alt="Ember & Bean coffee shop website homepage" loading="lazy">
-                        </div>
-                        <div class="feature-body">
-                            <p class="feature-kind">Hospitality website</p>
-                            <h3>Ember &amp; Bean</h3>
-                            <p>A warm, inviting site for an independent coffee house and bakery, with a live "open now" badge, tabbed menu and table bookings.</p>
-                            <ul class="feature-list">
-                                <li>Menu with categories, prices and dietary tags loaded from JSON</li>
-                                <li>Photo gallery with keyboard-friendly lightbox and reviews carousel</li>
-                                <li>Booking / events form and an admin dashboard to manage requests</li>
-                            </ul>
-                            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Node.js</li><li>Accessibility</li></ul>
-                        </div>
-                    </article>
+                <article class="case reveal">
+                    <div class="case-media">
+                        <img src="images/projects/ember-bean.jpg" alt="Ember & Bean coffee shop website homepage" loading="lazy" width="1200" height="640">
+                    </div>
+                    <div class="case-body">
+                        <span class="chip">Case 03/04</span>
+                        <h3>Ember &amp; Bean</h3>
+                        <p class="mono-sm">Hospitality website</p>
+                        <p>A warm, inviting site for an independent coffee house and bakery, with a live "open now" badge, tabbed menu and table bookings.</p>
+                        <p class="mono-sm result-label">Features:</p>
+                        <ul class="feature-list">
+                            <li>Menu with categories, prices and dietary tags loaded from JSON</li>
+                            <li>Photo gallery with keyboard-friendly lightbox and reviews carousel</li>
+                            <li>Booking / events form and an admin dashboard to manage requests</li>
+                        </ul>
+                        <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Node.js</li><li>Accessibility</li></ul>
+                    </div>
+                </article>
 
-                    <article class="feature-card reveal">
-                        <div class="feature-media">
-                            <img src="images/projects/common-goods.jpg" alt="Common Goods online store homepage" loading="lazy">
-                        </div>
-                        <div class="feature-body">
-                            <p class="feature-kind">E-commerce · Live</p>
-                            <h3>Common Goods</h3>
-                            <p>A clean, minimal online shop for homeware — product filtering, a slide-out basket and a full checkout flow backed by a real order API.</p>
-                            <ul class="feature-list">
-                                <li>Search, category filters, sorting and stock badges</li>
-                                <li>Stripe Checkout payments: card, Apple Pay and Google Pay, confirmed server-side and by webhook</li>
-                                <li>Server re-prices orders and reserves stock; admin shows revenue, orders and stock</li>
-                            </ul>
-                            <ul class="tags"><li>JavaScript</li><li>Node.js</li><li>Stripe</li><li>Netlify Functions</li><li>E-commerce</li></ul>
-                            <div class="feature-links">
-                                <a href="https://common-goods-store.netlify.app/" class="btn btn-small" target="_blank" rel="noopener"><i class='bx bx-link-external'></i> Live site</a>
-                            </div>
-                        </div>
-                    </article>
-                </div>
+                <article class="case reveal">
+                    <div class="case-media">
+                        <img src="images/projects/meridian.jpg" alt="Meridian & Co. business website homepage" loading="lazy" width="1200" height="640">
+                    </div>
+                    <div class="case-body">
+                        <span class="chip">Case 04/04</span>
+                        <h3>Meridian &amp; Co.</h3>
+                        <p class="mono-sm">Business website</p>
+                        <p>A polished site for a business advisory firm — services, process, testimonials and FAQ, with a contact form that feeds a private admin dashboard.</p>
+                        <p class="mono-sm result-label">Features:</p>
+                        <ul class="feature-list">
+                            <li>Animated stats, testimonial carousel and light / dark theme</li>
+                            <li>Contact &amp; newsletter API with validation, rate limiting and spam honeypot</li>
+                            <li>Token-protected admin: search, filter, update status, export to CSV</li>
+                        </ul>
+                        <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Node.js</li><li>REST API</li></ul>
+                    </div>
+                </article>
 
-                <div class="section-head section-head-sm reveal">
-                    <h3>Earlier projects</h3>
-                    <p>Smaller builds from my bootcamp and self-study.</p>
-                </div>
-
-                <div class="project-grid">
-                    <article class="project-card reveal">
-                        <img src="images/harrypottrH.png" alt="Harry Potter landing page" loading="lazy">
-                        <div class="project-body">
-                            <h4>Harry Potter landing page</h4>
-                            <p>Responsive landing page with a navbar and image layouts built with flexbox.</p>
-                            <div class="project-links">
-                                <a href="https://harrypotter-project.netlify.app/" target="_blank" rel="noopener"><i class='bx bx-link-external'></i> Live</a>
-                                <a href="https://github.com/JamesWB90/Harry-potter-project" target="_blank" rel="noopener"><i class='bx bxl-github'></i> Code</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="project-card reveal">
-                        <img src="images/BMI.png" alt="BMI calculator" loading="lazy">
-                        <div class="project-body">
-                            <h4>BMI calculator</h4>
-                            <p>Enter your height and weight to get your BMI, built with vanilla JavaScript.</p>
-                            <div class="project-links">
-                                <a href="https://jbbmi-calculator.netlify.app/" target="_blank" rel="noopener"><i class='bx bx-link-external'></i> Live</a>
-                                <a href="https://github.com/JamesWB90/BMI-Calculator-Project" target="_blank" rel="noopener"><i class='bx bxl-github'></i> Code</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="project-card reveal">
-                        <img src="images/reactcontact.png" alt="React contact cards app" loading="lazy">
-                        <div class="project-body">
-                            <h4>React contact app</h4>
-                            <p>Contact cards app built with React components and state.</p>
-                            <div class="project-links">
-                                <a href="https://contact-reactapp-projectjb.netlify.app/" target="_blank" rel="noopener"><i class='bx bx-link-external'></i> Live</a>
-                                <a href="https://github.com/JamesWB90/JBWeb-Dev-Course22/tree/main/Bath%20web%20Dev/week%208/Contact%20App" target="_blank" rel="noopener"><i class='bx bxl-github'></i> Code</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="project-card reveal">
-                        <img src="images/mario.png" alt="Mario sprite animation" loading="lazy">
-                        <div class="project-body">
-                            <h4>Mario animation</h4>
-                            <p>Sprite animation created with SVG images.</p>
-                            <div class="project-links">
-                                <a href="https://mario-spriteimg-project.netlify.app/" target="_blank" rel="noopener"><i class='bx bx-link-external'></i> Live</a>
-                                <a href="https://github.com/JamesWB90/Mario-sprite-project" target="_blank" rel="noopener"><i class='bx bxl-github'></i> Code</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="project-card reveal">
-                        <img src="images/newyork.png" alt="New York CSS animation" loading="lazy">
-                        <div class="project-body">
-                            <h4>New York animation</h4>
-                            <p>A city scene brought to life with pure CSS animation.</p>
-                            <div class="project-links">
-                                <a href="https://new-york-project.netlify.app/" target="_blank" rel="noopener"><i class='bx bx-link-external'></i> Live</a>
-                                <a href="https://github.com/JamesWB90/New-York-Project" target="_blank" rel="noopener"><i class='bx bxl-github'></i> Code</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="project-card reveal">
-                        <img src="images/sass.png" alt="Sass design project" loading="lazy">
-                        <div class="project-body">
-                            <h4>Sass design</h4>
-                            <p>Page styled with Sass variables, mixins and partials.</p>
-                            <div class="project-links">
-                                <a href="https://sass-projectjb.netlify.app/" target="_blank" rel="noopener"><i class='bx bx-link-external'></i> Live</a>
-                                <a href="https://github.com/JamesWB90/Sass-project" target="_blank" rel="noopener"><i class='bx bxl-github'></i> Code</a>
-                            </div>
-                        </div>
-                    </article>
+                <div class="earlier">
+                    <div class="section-head section-head-sm reveal">
+                        <p class="label">Earlier projects</p>
+                        <p class="section-intro">Smaller builds from my bootcamp and self-study.</p>
+                    </div>
+                    <ul class="earlier-list">
+                        <li class="reveal">
+                            <img src="images/harrypottrH.png" alt="Harry Potter landing page" loading="lazy">
+                            <div class="earlier-info"><h4>Harry Potter landing page</h4><p>Responsive landing page with a navbar and image layouts built with flexbox.</p></div>
+                            <span class="earlier-links"><a href="https://harrypotter-project.netlify.app/" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/JamesWB90/Harry-potter-project" target="_blank" rel="noopener">Code ↗</a></span>
+                        </li>
+                        <li class="reveal">
+                            <img src="images/BMI.png" alt="BMI calculator" loading="lazy">
+                            <div class="earlier-info"><h4>BMI calculator</h4><p>Enter your height and weight to get your BMI, built with vanilla JavaScript.</p></div>
+                            <span class="earlier-links"><a href="https://jbbmi-calculator.netlify.app/" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/JamesWB90/BMI-Calculator-Project" target="_blank" rel="noopener">Code ↗</a></span>
+                        </li>
+                        <li class="reveal">
+                            <img src="images/reactcontact.png" alt="React contact cards app" loading="lazy">
+                            <div class="earlier-info"><h4>React contact app</h4><p>Contact cards app built with React components and state.</p></div>
+                            <span class="earlier-links"><a href="https://contact-reactapp-projectjb.netlify.app/" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/JamesWB90/JBWeb-Dev-Course22/tree/main/Bath%20web%20Dev/week%208/Contact%20App" target="_blank" rel="noopener">Code ↗</a></span>
+                        </li>
+                        <li class="reveal">
+                            <img src="images/mario.png" alt="Mario sprite animation" loading="lazy">
+                            <div class="earlier-info"><h4>Mario animation</h4><p>Sprite animation created with SVG images.</p></div>
+                            <span class="earlier-links"><a href="https://mario-spriteimg-project.netlify.app/" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/JamesWB90/Mario-sprite-project" target="_blank" rel="noopener">Code ↗</a></span>
+                        </li>
+                        <li class="reveal">
+                            <img src="images/newyork.png" alt="New York CSS animation" loading="lazy">
+                            <div class="earlier-info"><h4>New York animation</h4><p>A city scene brought to life with pure CSS animation.</p></div>
+                            <span class="earlier-links"><a href="https://new-york-project.netlify.app/" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/JamesWB90/New-York-Project" target="_blank" rel="noopener">Code ↗</a></span>
+                        </li>
+                        <li class="reveal">
+                            <img src="images/sass.png" alt="Sass design project" loading="lazy">
+                            <div class="earlier-info"><h4>Sass design</h4><p>Page styled with Sass variables, mixins and partials.</p></div>
+                            <span class="earlier-links"><a href="https://sass-projectjb.netlify.app/" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/JamesWB90/Sass-project" target="_blank" rel="noopener">Code ↗</a></span>
+                        </li>
+                    </ul>
                 </div>
             </div>
         </section>
 
         <!-- ---------------- Skills ---------------- -->
-        <section class="section" id="skills">
+        <section class="section section-alt" id="skills">
             <div class="container">
-                <div class="section-head reveal">
-                    <p class="section-label">Toolkit</p>
-                    <h2>Skills &amp; tools</h2>
-                    <p>What I use to take a project from idea to launch.</p>
+                <div class="section-head">
+                    <p class="label reveal">Toolkit</p>
+                    <h2 class="heading reveal">Skills &amp; tools <span class="muted">I use to take a project from idea to launch.</span></h2>
                 </div>
-
                 <ul class="skills reveal">
                     <li><img src="images/002-html-5.png" alt="">HTML5</li>
                     <li><img src="images/003-css-3.png" alt="">CSS3</li>
@@ -308,42 +297,121 @@
             </div>
         </section>
 
+        <!-- ---------------- Process ---------------- -->
+        <section class="section" id="process">
+            <div class="container">
+                <div class="section-head">
+                    <p class="label reveal">Process</p>
+                    <h2 class="heading reveal">A simple way to work, <span class="muted">with no surprises.</span></h2>
+                </div>
+                <ol class="steps">
+                    <li class="step reveal">
+                        <span class="mono-sm">01</span>
+                        <h3>Discover</h3>
+                        <p>A short call to understand your business, your customers and what the site needs to do. You get a clear quote and plan.</p>
+                    </li>
+                    <li class="step reveal">
+                        <span class="mono-sm">02</span>
+                        <h3>Design</h3>
+                        <p>Layouts and a look designed in Figma, so you can see and shape the site before any code is written.</p>
+                    </li>
+                    <li class="step reveal">
+                        <span class="mono-sm">03</span>
+                        <h3>Build</h3>
+                        <p>Hand-coded, fast and mobile-first, with forms, bookings or payments set up and tested properly.</p>
+                    </li>
+                    <li class="step reveal">
+                        <span class="mono-sm">04</span>
+                        <h3>Launch &amp; support</h3>
+                        <p>I put it live on your domain, show you how to run it, and stay around for changes and updates.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
         <!-- ---------------- Services ---------------- -->
         <section class="section section-alt" id="services">
             <div class="container">
-                <div class="section-head reveal">
-                    <p class="section-label">Services</p>
-                    <h2>How I can help</h2>
+                <div class="section-head">
+                    <p class="label reveal">Services</p>
+                    <h2 class="heading reveal">How I can help.</h2>
                 </div>
-
                 <div class="services">
                     <div class="service reveal">
                         <i class='bx bx-layout'></i>
                         <h3>Website design &amp; build</h3>
                         <p>Custom, responsive websites for small businesses — designed around your customers and built to load fast on any device.</p>
+                        <p class="mono-sm">Design / Build / Contact forms</p>
                     </div>
                     <div class="service reveal">
                         <i class='bx bx-cart'></i>
                         <h3>Online shops &amp; bookings</h3>
                         <p>Product catalogues, baskets, checkouts and booking forms, with a simple dashboard so you can manage everything yourself.</p>
+                        <p class="mono-sm">Stripe / Apple Pay / Google Pay</p>
                     </div>
                     <div class="service reveal">
                         <i class='bx bx-paint'></i>
                         <h3>UX &amp; UI design</h3>
                         <p>Wireframes and prototypes in Figma, so we can test ideas and get the experience right before a line of code is written.</p>
+                        <p class="mono-sm">Figma / Prototypes / Web apps</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- ---------------- Contact ---------------- -->
-        <section class="section" id="contact">
+        <!-- ---------------- FAQs ---------------- -->
+        <section class="section" id="faqs">
+            <div class="container">
+                <div class="section-head">
+                    <p class="label reveal">FAQs</p>
+                    <h2 class="heading reveal">Useful things to know <span class="muted">before we start.</span></h2>
+                </div>
+                <div class="faq-grid">
+                    <div class="faqs reveal">
+                        <details>
+                            <summary>How much does a website cost?</summary>
+                            <p>It depends on what the site needs to do. After a short call I’ll send a clear quote, so you know the full cost before any work starts.</p>
+                        </details>
+                        <details>
+                            <summary>Will I be able to update it myself?</summary>
+                            <p>Yes. Sites can include a simple admin dashboard for things like enquiries, bookings, orders and stock, and I’ll show you how everything works.</p>
+                        </details>
+                        <details>
+                            <summary>Can my website take payments?</summary>
+                            <p>Yes. I set up Stripe Checkout, so customers can pay by card, Apple Pay or Google Pay. Card details are handled by Stripe and never touch your site.</p>
+                        </details>
+                        <details>
+                            <summary>Will it work on phones?</summary>
+                            <p>Every site is built mobile-first and tested on phones, tablets and desktops, with accessibility in mind.</p>
+                        </details>
+                        <details>
+                            <summary>Do you only work in Kent?</summary>
+                            <p>I’m based in Kent / London and happy to meet locally, but I can work with businesses anywhere in the UK by video call and email.</p>
+                        </details>
+                    </div>
+                    <aside class="faq-aside reveal">
+                        <p class="label">Who you’ll work with</p>
+                        <blockquote>“I’ve always loved working with customers and clients — understanding what they need and finding the solution that suits them best. That’s the approach I bring to every site.”</blockquote>
+                        <div class="person">
+                            <img src="images/profile.jpg" alt="" width="96" height="96">
+                            <div>
+                                <p class="person-name">James Bailey</p>
+                                <p class="mono-sm">Developer &amp; designer</p>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- ---------------- Contact (dark) ---------------- -->
+        <section class="section dark" id="contact">
             <div class="container contact-grid">
-                <div class="contact-text reveal">
-                    <p class="section-label">Contact</p>
-                    <h2>Let's work together.</h2>
-                    <p>Have a project in mind, or just want to say hello? Send me a message and I'll get back to you.</p>
-                    <ul class="contact-list">
+                <div>
+                    <p class="label reveal">Contact</p>
+                    <h2 class="heading reveal">Let’s work <span class="muted">together.</span></h2>
+                    <p class="contact-lead reveal">Have a project in mind, or just want to say hello? Send me a message and I’ll get back to you.</p>
+                    <ul class="contact-list reveal">
                         <li><i class='bx bx-envelope'></i><a href="mailto:baileyjames48@gmail.com">baileyjames48@gmail.com</a></li>
                         <li><i class='bx bx-map'></i>Kent / London, UK</li>
                     </ul>
@@ -353,7 +421,6 @@
                     <input type="hidden" name="_next" id="form-next" value="">
                     <input type="hidden" name="_subject" value="New message from your portfolio">
                     <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-
                     <div class="field-row">
                         <label>Name
                             <input type="text" name="Name" autocomplete="name" required>
@@ -366,18 +433,37 @@
                         <input type="text" name="Subject" required>
                     </label>
                     <label>Message
-                        <textarea name="Message" rows="6" required></textarea>
+                        <textarea name="Message" rows="5" required></textarea>
                     </label>
-                    <button type="submit" class="btn">Send message <i class='bx bx-send'></i></button>
+                    <button type="submit" class="btn btn-light">Send message <span class="btn-arrow" aria-hidden="true">→</span></button>
                 </form>
             </div>
         </section>
     </main>
 
+    <!-- ---------------- Footer ---------------- -->
     <footer class="site-footer">
-        <div class="container footer-inner">
-            <p>© <span id="year">2026</span> James Bailey. All rights reserved.</p>
-            <a href="#home" class="back-top">Back to top <i class='bx bx-up-arrow-alt'></i></a>
+        <div class="container">
+            <p class="footer-mark" aria-hidden="true">JAMES BAILEY</p>
+            <div class="footer-grid">
+                <nav class="footer-links" aria-label="Footer">
+                    <a href="#home">Home</a>
+                    <a href="#work">Work</a>
+                    <a href="#services">Services</a>
+                    <a href="#about">About</a>
+                    <a href="#process">Process</a>
+                    <a href="#faqs">FAQs</a>
+                </nav>
+                <div class="footer-contact">
+                    <a href="#contact" class="btn btn-sm">Let's talk <span class="btn-arrow" aria-hidden="true">→</span></a>
+                    <a class="footer-email" href="mailto:baileyjames48@gmail.com">baileyjames48@gmail.com</a>
+                </div>
+            </div>
+            <p class="small muted">Based in Kent / London. Working UK-wide.</p>
+            <div class="footer-bottom mono-sm">
+                <span>© <span id="year">2026</span> James Bailey. All rights reserved.</span>
+                <a href="#home" class="back-top">Back to top ↑</a>
+            </div>
         </div>
     </footer>
 
