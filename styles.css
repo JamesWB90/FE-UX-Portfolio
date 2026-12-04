@@ -8,7 +8,8 @@
     --bg-alt: #dedcd0;
     --surface: #f1f0e8;
     --text: #161815;
-    --muted: #7c7e75;
+    --muted: #5c5e56;
+    --muted-large: #74766d;
     --line: rgba(22, 24, 21, .14);
 
     /* Dark sections (About, Contact) */
@@ -36,12 +37,13 @@
     --surface: #1c1f1b;
     --text: #e8e7dc;
     --muted: #8d8f86;
+    --muted-large: #8d8f86;
     --line: rgba(232, 231, 220, .13);
 
     --dark-bg: #e8e7dc;
     --dark-surface: #dedcd0;
     --dark-text: #161815;
-    --dark-muted: #6f7168;
+    --dark-muted: #5c5e56;
     --dark-line: rgba(22, 24, 21, .14);
 
     --accent: #6fbf95;
@@ -88,6 +90,7 @@ h1, h2, h3, h4 {
 .skip-link:focus { top: 16px; }
 
 .muted { color: var(--muted); }
+.display .muted, .heading .muted { color: var(--muted-large); }
 .small { font-size: .9rem; }
 
 /* ---------- Type ---------- */
@@ -298,7 +301,7 @@ h1, h2, h3, h4 {
 .earlier-links a:hover { border-color: currentColor; }
 
 /* ---------- Skills ---------- */
-.skills { display: grid; grid-template-columns: repeat(6, 1fr); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.skills { display: grid; grid-template-columns: repeat(7, 1fr); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
 .skills li {
     display: flex; align-items: center; gap: .9rem;
     padding: 1.3rem 1.2rem;
@@ -462,4 +465,33 @@ h1, h2, h3, h4 {
     html { scroll-behavior: auto; }
     *, *::before, *::after { animation: none !important; transition: none !important; }
     .js .reveal { opacity: 1; transform: none; }
+}
+
+/* ---------- Review fixes ---------- */
+/* Live-site cue on clickable case screenshots */
+a.case-media { position: relative; }
+.case-media-cue {
+    position: absolute; right: 12px; bottom: 12px;
+    display: inline-flex; align-items: center; gap: .4rem;
+    padding: .45rem .7rem; border-radius: 4px;
+    background: var(--text); color: var(--bg);
+    font-family: var(--font-mono); font-size: .72rem; letter-spacing: .06em; text-transform: uppercase;
+    opacity: 0; transform: translateY(6px); transition: opacity .25s, transform .25s;
+}
+a.case-media:hover .case-media-cue, a.case-media:focus-visible .case-media-cue { opacity: 1; transform: none; }
+
+/* Bigger tap areas on touch screens, same look */
+@media (pointer: coarse) {
+    .earlier-links a, .footer-links a { position: relative; }
+    .earlier-links a::before, .footer-links a::before { content: ""; position: absolute; inset: -12px -6px; }
+    .socials a { width: 44px; height: 44px; }
+    .icon-btn { min-width: 44px; min-height: 44px; }
+    .btn-sm { min-height: 44px; }
+}
+
+/* Phones: keep the hero buttons on the first screen */
+@media (max-width: 700px) {
+    .hero-photo { width: 150px; }
+    .hero-photo .float-card { right: auto; left: calc(100% - 28px); bottom: 14px; white-space: nowrap; }
+    .hero-aside > p { margin: 1.3rem 0 1.2rem; font-size: .97rem; }
 }
